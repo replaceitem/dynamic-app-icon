@@ -9,7 +9,6 @@
         "MinecraftMixin",
         "MultiplayerServerListWidgetServerEntryMixin",
         "WindowMixin",
-        "WorldIconAccessor",
         "WorldListWidgetWorldEntryMixin"
     ],
     "injectors": {
